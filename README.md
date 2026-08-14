@@ -18,9 +18,11 @@ dinámicas, motivadoras e interactivas.
 La plataforma conecta:
 
 Aprendizaje + Gamificación + Evaluación + Datos
+
 Los docentes pueden crear actividades académicas y asignarlas a sus estudiantes,
 mientras que los estudiantes pueden aprender mediante juegos, superar retos, obtener
 puntos y consultar su progreso.
+
 Cada actividad realizada genera información que se almacena en la base de datos y
 permite realizar un seguimiento del rendimiento académico.
 
